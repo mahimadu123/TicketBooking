@@ -1,0 +1,148 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #eef2f3;
+    color: #333;
+}
+
+#head {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#head h1 {
+    margin: 0 0 10px 0;
+    font-size: 28px;
+}
+
+.filter-container {
+    margin-top: 10px;
+}
+
+.filter-container select {
+    width: auto;
+    display: inline-block;
+    padding: 5px 10px;
+    margin-left: 10px;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    max-width: 450px;
+    margin: 30px auto;
+    border-radius: 8px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.05);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+#submit_btn {
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+#submit_btn:hover {
+    background-color: #218838;
+}
+
+ul {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.booking-card {
+    background: white;
+    border-left: 5px solid #007bff;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 6px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.card-details p {
+    margin: 4px 0;
+}
+
+.bus-badge {
+    background-color: #e2e3e5;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-actions button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.btn-edit {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+}
+
+.card-actions button:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+    .booking-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .card-actions {
+        margin-top: 15px;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+    }
+}

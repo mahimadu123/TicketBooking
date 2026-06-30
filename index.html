@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="head">
+        <h1>BUS BOOKING</h1>
+        <div class="filter-container">
+            <label for="filter">Filter by Bus:</label>
+            <select id="filter">
+                <option value="all">All</option>
+                <option value="bus1">Sitting non Ac</option>
+                <option value="bus2">Sleeper non Ac</option>
+                <option value="bus3">Sitting Ac</option>
+                <option value="bus4">Sleeper Ac</option>
+            </select>
+        </div>
+    </div>
+    <br><br>
+
+    <form id="booking_form">
+        <input type="hidden" id="edit_id" value="">
+
+        <label>Name:</label>
+        <input type="text" id="username" required>
+        
+        <label>Age:</label>
+        <input type="number" id="age" required>
+        
+        <label>Phone Number:</label>
+        <input type="number" id="phn_num" required>
+        
+        <label>Email:</label>
+        <input type="email" id="mail" required>
+        
+        <label for="category">Type of Bus:</label>
+        <select id="category" required>
+            <option value="">Please Select</option>
+            <option value="bus1">Sitting non Ac</option>
+            <option value="bus2">Sleeper non Ac</option>
+            <option value="bus3">Sitting Ac</option>
+            <option value="bus4">Sleeper Ac</option>
+        </select>
+
+        <button type="submit" id="submit_btn">Submit</button>
+    </form>
+
+    <h2 style="text-align: center; margin-top: 30px;">Active Bookings</h2>
+    <ul id="bookings_list"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
